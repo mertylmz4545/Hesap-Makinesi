@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="hs2.css" />
+    <title>Hesap Makinesi</title>
+  </head>
+  <body>
+    <div class="container">
+      <form name="form">
+        <input type="text" class="textview" name="textview" />
+      </form>
+
+      <table>
+        <tr>
+          <td><input style="background-color: chartreuse;" type="button" class="button" value="sil" onclick="back()"></td>
+          <td><input style="background-color: aqua;" type="button" class="button" value="/" onclick="insert('/')"></td>
+          <td><input style="background-color: aqua;" type="button" class="button" value="x" onclick="insert('*')"></td>
+        </tr>
+
+        <tr>
+          <td><input style="background-color: bisque;" type="button" class="button" value="7" onclick="insert('7')"></td>
+          <td><input style="background-color: bisque;" type="button" class="button" value="8" onclick="insert('8')"></td>
+          <td><input style="background-color: bisque;" type="button" class="button" value="9" onclick="insert('9')"></td>
+          <td><input style="background-color: aqua;" type="button" class="button" value="-" onclick="insert('-')"></td>
+        </tr>
+
+         <tr>
+          <td><input style="background-color: bisque;" type="button" class="button" value="4" onclick="insert('4')"></td>
+          <td><input style="background-color: bisque;" type="button" class="button" value="5" onclick="insert('5')"></td>
+          <td><input style="background-color: bisque;" type="button" class="button" value="6" onclick="insert('6')"></td>
+          <td><input style="background-color: aqua;" type="button" class="button" value="+" onclick="insert('+')"></td>
+        </tr>
+
+         <tr>
+          <td><input style="background-color: bisque;" type="button" class="button" value="1" onclick="insert('1')"></td>
+          <td><input style="background-color: bisque;" type="button" class="button" value="2" onclick="insert('2')"></td>
+          <td><input style="background-color: bisque;" type="button" class="button" value="3" onclick="insert('3')"></td>
+          <td><input style="background-color: orangered;" type="button" class="button" height="100" value="=" onclick="equal()"></td>
+        </tr>
+
+         <tr>
+          <td  colspan="2"><input style="background-color: bisque;" type="button" style="width: 81;" class="button" value="0" onclick="insert('0')"></td>
+          <td><input type="button" class="button" value="." onclick="insert('.')"></td>
+        </tr>
+
+      </table>
+
+    </div>
+    <script src="hs3.js"></script>
+  </body>
+</html>
